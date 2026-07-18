@@ -1,4 +1,5 @@
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000/api/v1";
+const API_URL =
+  import.meta.env.VITE_API_URL || "https://luna-api-39v4.onrender.com/api/v1";
 
 const apiFetch = async (endpoint: string, options: RequestInit = {}) => {
   const token = localStorage.getItem("access_token");
